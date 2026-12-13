@@ -37,6 +37,30 @@
     .modal-backdrop{position:fixed;inset:0;background:#10182775;backdrop-filter:blur(5px);z-index:30;display:none;align-items:center;justify-content:center;padding:20px}.modal-backdrop.open{display:flex}.modal{background:#fff;border-radius:18px;width:min(760px,100%);max-height:min(84vh,900px);display:flex;flex-direction:column;box-shadow:0 25px 80px #10182740;overflow:hidden}.modal.small{width:min(420px,100%)}.modal-head{display:flex;align-items:center;justify-content:space-between;padding:17px 20px;border-bottom:1px solid var(--line);gap:15px}.modal-head h3{font-size:14px;margin:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.modal-body{padding:20px;overflow:auto}.modal-foot{padding:14px 20px;border-top:1px solid var(--line);display:flex;justify-content:flex-end;gap:9px}.field-label{font-size:11px;font-weight:700;color:#657187;display:block;margin-bottom:8px}.field{width:100%;border:1px solid var(--line);padding:12px;border-radius:10px;outline:none}.field:focus{border-color:#aaa2fb;box-shadow:0 0 0 3px #7567ef18}.preview-image{max-width:100%;max-height:62vh;object-fit:contain;display:block;margin:auto;border-radius:9px}.preview-frame{width:100%;height:65vh;border:0;background:#f5f6fa;border-radius:9px}.preview-text{white-space:pre-wrap;overflow-wrap:anywhere;background:#f6f7fb;border:1px solid var(--line);border-radius:10px;padding:16px;font:12px/1.65 ui-monospace,SFMono-Regular,Consolas,monospace;max-height:62vh;overflow:auto}.preview-unsupported{text-align:center;padding:45px 20px;color:#8993a5}.preview-unsupported svg{width:42px;height:42px;margin-bottom:12px;color:#9b92ed}.preview-unsupported p{font-size:12px;line-height:1.7}.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#202b40;color:#fff;padding:11px 16px;border-radius:11px;font-size:12px;box-shadow:var(--shadow);z-index:50;transition:.25s}.toast.show{opacity:1;transform:translate(-50%,0)}
     @media(max-width:900px){.app{grid-template-columns:220px minmax(0,1fr)}.main{padding:24px 20px}.table-header,.file-row{grid-template-columns:minmax(160px,1.7fr) minmax(90px,.7fr) 75px}.table-header span:nth-child(3),.file-location{display:none}}
     @media(max-width:650px){.app{display:block}.sidebar{min-height:0;padding:13px 14px 10px}.brand{padding:0 4px 10px}.brand-sub,.sidebar .side-label,.sidebar .nav-btn{display:none}.tree{display:flex;gap:4px;overflow:auto;padding-bottom:3px}.tree-children{display:none!important}.folder-node{width:auto;flex:none;padding:8px 10px}.folder-node .folder-caret{display:none}.main{padding:20px 13px}.topbar{margin-bottom:21px}.welcome h1{font-size:20px}.toolbar{flex-wrap:wrap}.search-wrap{max-width:none;flex-basis:100%}.toolbar .btn{flex:1}.content-card{min-height:460px}.content-head{padding:17px}.content-title-row{align-items:flex-start}.view-tools{display:none}.table-wrap{padding:0 10px 12px}.table-header,.file-row{grid-template-columns:minmax(130px,1fr) 75px}.table-header span:nth-child(2),.file-date{display:none}.file-row{gap:6px;padding:10px 8px}.file-main{gap:8px}.file-icon{width:33px;height:33px}.file-actions{opacity:1}.file-name{font-size:11px}.file-sub{font-size:9px}}
+
+    /* File Explorer / Windows 11 inspired interface */
+    :root{--bg:#f3f5f7;--surface:#fff;--surface-2:#f7f8fa;--line:#e3e6ea;--text:#202124;--muted:#707782;--primary:#1677d2;--primary-2:#2688e0;--primary-soft:#e8f2fc;--sidebar:#f4f5f7;--sidebar-muted:#404650;--shadow:0 1px 3px #0000000a;--radius:8px}
+    body{font-family:"Segoe UI",system-ui,sans-serif;background:#f3f5f7;color:#202124;font-size:13px}
+    .app{grid-template-columns:238px minmax(0,1fr);gap:0}
+    .sidebar{background:#f4f5f7;color:#303640;padding:15px 10px 12px;border-right:1px solid #e1e4e8;min-height:100vh}
+    .brand{padding:3px 10px 19px;gap:10px}.brand-mark{width:31px;height:31px;border-radius:7px;background:#1683d8;box-shadow:none}.brand-name{font-size:15px;color:#202124}.brand-sub{display:none}
+    .side-label{font-size:11px;letter-spacing:0;text-transform:none;color:#747b85;font-weight:650;padding:0 12px;margin:9px 0 6px}
+    .nav-btn,.folder-node{color:#39414b;border-radius:5px;padding:8px 10px;font-size:12px;gap:10px}.nav-btn:hover,.folder-node:hover{background:#e8ebef;color:#202124}.nav-btn.active{background:#e1efff;color:#075da8;box-shadow:none;font-weight:650}.nav-btn.active svg{color:#0876c9}.nav-btn svg{width:16px;height:16px}.nav-count{color:#737b86}
+    .folder-node{padding-top:7px;padding-bottom:7px;font-size:12px}.folder-node.active{background:#e1efff;color:#075da8}.folder-node .folder-symbol{color:#d39a27}.tree-children{border-left-color:#d7dce2}
+    .main{max-width:none;padding:0 25px 25px;width:100%;margin:0}
+    .topbar{height:57px;margin:0 -25px 0;padding:0 25px;background:#fff;border-bottom:1px solid #e3e6ea}.welcome h1{font-size:14px;letter-spacing:0;font-weight:650;margin:0}.welcome p{display:none}.top-actions{gap:7px}
+    .toolbar{display:flex;gap:7px;align-items:center;margin:13px 0 12px}.search-wrap{max-width:460px}.search{border:1px solid #d8dde3;background:#fff;border-radius:5px;padding:9px 12px 9px 36px;font-size:12px}.search:focus{border-color:#2685d8;box-shadow:0 0 0 1px #2685d8}.search-wrap svg{left:11px}.btn{border:1px solid #dce1e6;background:#fff;color:#303943;padding:8px 11px;border-radius:5px;font-size:12px;font-weight:550;box-shadow:none}.btn:hover{background:#f1f4f7;border-color:#cbd2da;transform:none}.btn-primary{background:#1677d2;border-color:#1677d2;color:#fff;box-shadow:none}.btn-primary:hover{background:#0868bd;border-color:#0868bd}
+    .content-card{border:1px solid #e1e5e9;border-radius:7px;box-shadow:none;min-height:calc(100vh - 104px);background:#fff}.content-head{padding:12px 16px 10px;border-bottom:1px solid #e7e9ec}.breadcrumbs{margin:0 0 10px;gap:7px;font-size:12px;color:#68717c}.crumb{font-size:12px;color:#586473;border-radius:4px;padding:3px 5px}.crumb:hover{background:#edf2f7;color:#176fc1}.crumb.current{color:#202124;font-weight:650}.crumb-sep{color:#9aa2ad}
+    .content-title-row{gap:12px}.content-title{gap:8px}.title-icon{width:25px;height:25px;border-radius:4px;background:transparent;color:#d49a27}.title-icon svg{width:22px;height:22px}.content-title h2{font-size:14px;font-weight:650;letter-spacing:0}.content-title p{font-size:11px;color:#7a828d}.view-select{border:1px solid #dfe3e8;border-radius:5px;padding:6px 8px;font-size:11px}
+    .table-wrap{padding:0 12px 15px}.table-header,.file-row{grid-template-columns:minmax(220px,2.1fr) minmax(125px,1fr) minmax(85px,.7fr) minmax(75px,.6fr) 82px;gap:12px}.table-header{padding:10px 9px 8px;color:#58616c;font-size:11px;letter-spacing:0;text-transform:none;font-weight:650;border-bottom:1px solid #e7e9ec}.table-header span:last-child{text-align:right}.item-row{border-top:0}.file-row{min-height:41px;padding:5px 9px;border-radius:4px}.file-row:hover{background:#eff6fd}.file-main{gap:9px}.file-icon{width:25px;height:25px;border-radius:4px;background:transparent;color:#64748b}.file-icon svg{width:20px;height:20px}.file-icon.folder{background:transparent;color:#d49a27}.file-icon.image{background:transparent;color:#16845b}.file-icon.pdf{background:transparent;color:#d64545}.file-icon.text{background:transparent;color:#3977c8}.file-icon.video{background:transparent;color:#8055b7}.file-name{font-size:12px;font-weight:500;color:#242a32}.file-sub{display:none}.file-location,.file-date{font-size:11px;color:#626b77}.file-actions{opacity:0}.icon-btn{width:25px;height:25px;border-radius:4px}.icon-btn:hover{background:#e8f2fc;color:#1677d2}
+    .empty{min-height:390px}.empty-art{background:#edf4fb;color:#2679bf;border-radius:15px}.empty h3{font-size:15px;font-weight:600}.modal{border-radius:9px}.modal-head h3{font-size:14px}
+    .explorer-nav{display:flex;align-items:center;gap:5px;margin:12px 0 0}.explorer-nav button{border:0;background:transparent;color:#59636f;width:30px;height:29px;border-radius:5px;display:grid;place-items:center}.explorer-nav button:hover{background:#e9edf2}.explorer-nav button:disabled{opacity:.35;cursor:default}.address-bar{height:30px;display:flex;align-items:center;gap:7px;border:1px solid #dce1e6;border-radius:5px;background:#fff;padding:0 9px;flex:1;min-width:0;color:#53606e;font-size:12px}.address-bar .path{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1}.address-bar .refresh{border:0;background:transparent;color:#6e7782;padding:3px}.toolbar .search-wrap{margin-left:5px}
+    .quick-links{display:flex;flex-direction:column;gap:1px}.quick-links .nav-btn{font-size:12px}.quick-links .nav-btn svg{color:#677482}.nav-separator{height:1px;background:#e0e4e8;margin:9px 8px}
+    .listing.grid-view{display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:5px;padding:12px}.listing.grid-view .table-header{display:none}.listing.grid-view .item-row{border:0}.listing.grid-view .file-row{min-height:112px;border:1px solid transparent;border-radius:6px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:10px}.listing.grid-view .file-row:hover{border-color:#d7e7f8;background:#f1f7fd}.listing.grid-view .file-main{flex-direction:column;gap:7px}.listing.grid-view .file-icon{width:42px;height:42px}.listing.grid-view .file-icon svg{width:32px;height:32px}.listing.grid-view .file-name{max-width:130px;white-space:normal;overflow-wrap:anywhere}.listing.grid-view .file-location,.listing.grid-view .file-date{display:none}.listing.grid-view .file-actions{opacity:1}
+    .toolbar .view-toggle{display:flex;gap:2px;border:1px solid #dce1e6;border-radius:5px;padding:2px;background:#fff}.view-toggle button{border:0;background:transparent;color:#5d6874;width:29px;height:26px;border-radius:3px;display:grid;place-items:center}.view-toggle button.active{background:#e4f0fc;color:#086cbd}
+    @media(max-width:900px){.app{grid-template-columns:205px minmax(0,1fr)}.main{padding:0 15px 20px}.topbar{margin:0 -15px;padding:0 15px}.table-header,.file-row{grid-template-columns:minmax(150px,1.6fr) minmax(90px,.8fr) 70px 60px 70px}.table-header span:nth-child(3),.file-location{display:none}}
+    @media(max-width:650px){.app{display:block}.sidebar{min-height:0;padding:10px;border-right:0;border-bottom:1px solid #e1e4e8}.brand{padding:0 4px 8px}.brand-sub,.sidebar .side-label,.sidebar .nav-btn{display:none}.tree{display:flex;gap:4px;overflow:auto}.tree-children{display:none!important}.folder-node{width:auto;flex:none}.main{padding:0 10px 16px}.topbar{height:49px;margin:0 -10px;padding:0 12px}.explorer-nav{margin-top:8px}.toolbar{margin:10px 0;flex-wrap:wrap}.search-wrap{max-width:none;flex-basis:100%;margin-left:0!important}.toolbar .btn{flex:1}.content-card{min-height:450px}.content-head{padding:11px}.table-wrap{padding:0 6px 10px}.table-header,.file-row{grid-template-columns:minmax(130px,1fr) 70px}.table-header span:nth-child(2),.file-date{display:none}.file-row{gap:5px;padding:8px 5px}.file-actions{opacity:1}.address-bar{font-size:11px}}
+
   </style>
 </head>
 <body>
@@ -46,9 +70,19 @@
         <div class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 7.5A2.5 2.5 0 0 1 6 5h4l2 2h6a2.5 2.5 0 0 1 2.5 2.5v8A2.5 2.5 0 0 1 18 20H6a2.5 2.5 0 0 1-2.5-2.5z"/><path d="M3.5 10h17"/></svg></div>
         <div><div class="brand-name">FileSpace</div><div class="brand-sub">Personal workspace</div></div>
       </div>
-      <div class="side-label">Рабочее пространство</div>
-      <button class="nav-btn active" id="allFilesBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4h4L12 6.5h6.5A1.5 1.5 0 0 1 20 8v10.5a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 18.5z"/><path d="M4 9h16"/></svg>Все файлы <span class="nav-count" id="allCount">0</span></button>
-      <button class="nav-btn" id="recentBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3 2"/></svg>Недавние</button>
+      <div class="side-label">Главная</div>
+      <div class="quick-links">
+        <button class="nav-btn active" id="homeNav">⌂ Главная</button>
+        <button class="nav-btn" id="recentNav">◷ Недавние</button>
+        <button class="nav-btn" id="desktopNav">▧ Рабочий стол</button>
+        <button class="nav-btn" id="downloadsNav">⇩ Загрузки</button>
+        <button class="nav-btn" id="documentsNav">▤ Документы</button>
+        <button class="nav-btn" id="picturesNav">▧ Изображения</button>
+      </div>
+      <div class="nav-separator"></div>
+      <div class="side-label">Этот компьютер</div>
+      <button class="nav-btn" id="allFilesBtn" style="display:none"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4h4L12 6.5h6.5A1.5 1.5 0 0 1 20 8v10.5a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 18.5z"/><path d="M4 9h16"/></svg>Этот компьютер <span class="nav-count" id="allCount">0</span></button>
+      <button class="nav-btn" id="recentBtn" style="display:none"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3 2"/></svg>Недавние</button>
       <div class="side-label" style="margin-top:27px">Мои папки</div>
       <div class="tree" id="folderTree"></div>
       <div class="sidebar-spacer"></div>
@@ -56,13 +90,18 @@
 
     <main class="main">
       <header class="topbar">
-        <div class="welcome"><h1>Ваше пространство</h1><p>Всё важное — аккуратно в одном месте.</p></div>
+        <div class="welcome"><h1>Проводник</h1><p>Файлы и папки</p></div>
         <div class="top-actions"><button class="btn" id="githubSettingsBtn">⚙ Подключение</button></div>
       </header>
 
+      <div class="explorer-nav">
+        <button id="backBtn" title="Назад" disabled>‹</button><button id="forwardBtn" title="Вперёд" disabled>›</button><button id="upBtn" title="Вверх">↑</button>
+        <div class="address-bar"><span>⌂</span><span class="path" id="addressPath">Главная</span><button class="refresh" id="refreshBtn" title="Обновить">↻</button></div>
+      </div>
       <section class="toolbar">
         <div class="search-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg><input class="search" id="searchInput" type="search" placeholder="Поиск файлов и папок..." autocomplete="off"></div>
         <button class="btn" id="newFolderBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3.5 7.5A2.5 2.5 0 0 1 6 5h4l2 2h6a2.5 2.5 0 0 1 2.5 2.5v9A1.5 1.5 0 0 1 19.5 20h-15A1.5 1.5 0 0 1 3 18.5z"/><path d="M12 10v6m-3-3h6"/></svg>Новая папка</button>
+        <div class="view-toggle"><button id="listViewBtn" class="active" title="Подробности">☷</button><button id="gridViewBtn" title="Значки">▦</button></div>
         <button class="btn btn-primary" id="uploadBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 15V4m-4 4 4-4 4 4"/><path d="M5 14v4.5A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5V14"/></svg>Загрузить файлы</button>
         <input type="file" id="fileInput" multiple hidden>
       </section>
@@ -102,6 +141,7 @@
     'use strict';
     const ROOT_ID = 'root';
     let folders = [], files = [], currentFolderId = ROOT_ID, recentMode = false, previewFile = null, previewUrl = null, toastTimer = null;
+    let viewMode='list',historyStack=[ROOT_ID],historyIndex=0;
     let gh = JSON.parse(localStorage.getItem('filespace-gh-config')||'null');
     let token = sessionStorage.getItem('filespace-gh-token')||'';
     const $ = (id) => document.getElementById(id);
@@ -142,7 +182,7 @@
       const root=folderById(ROOT_ID);
       const host=$('folderTree');host.innerHTML='';
       const addNode=(folder,depth=0)=>{
-        const button=document.createElement('button');button.className='folder-node'+(folder.id===currentFolderId&&!recentMode?' active':'');button.style.paddingLeft=`${10+Math.min(depth,4)*10}px`;button.innerHTML=`${svg('folder',15)}<span class="folder-name"></span>`;button.querySelector('.folder-name').textContent=folder.name;button.addEventListener('click',()=>{currentFolderId=folder.id;recentMode=false;$('searchInput').value='';render();});host.appendChild(button);
+        const button=document.createElement('button');button.className='folder-node'+(folder.id===currentFolderId&&!recentMode?' active':'');button.style.paddingLeft=`${10+Math.min(depth,4)*10}px`;button.innerHTML=`${svg('folder',15)}<span class="folder-name"></span>`;button.querySelector('.folder-name').textContent=folder.name;button.addEventListener('click',()=>{navigateTo(folder.id);});host.appendChild(button);
         childrenOf(folder.id).forEach(child=>addNode(child,depth+1));
       };
       childrenOf(root.id).forEach(folder=>addNode(folder));
@@ -151,15 +191,17 @@
     function renderBreadcrumbs(){
       const host=$('breadcrumbs');host.innerHTML='';
       const path=[];let node=folderById(currentFolderId);while(node){path.unshift(node);if(node.id===ROOT_ID)break;node=folders.find(f=>f.id===node.parentId);}
-      path.forEach((folder,index)=>{if(index){const sep=document.createElement('span');sep.className='crumb-sep';sep.textContent='›';host.appendChild(sep);}const btn=document.createElement('button');btn.className='crumb'+(index===path.length-1&&!recentMode?' current':'');btn.textContent=folder.name;btn.addEventListener('click',()=>{currentFolderId=folder.id;recentMode=false;render();});host.appendChild(btn);});
+      path.forEach((folder,index)=>{if(index){const sep=document.createElement('span');sep.className='crumb-sep';sep.textContent='›';host.appendChild(sep);}const btn=document.createElement('button');btn.className='crumb'+(index===path.length-1&&!recentMode?' current':'');btn.textContent=folder.name;btn.addEventListener('click',()=>{navigateTo(folder.id);});host.appendChild(btn);});
       if(recentMode){const sep=document.createElement('span');sep.className='crumb-sep';sep.textContent='›';host.appendChild(sep);const label=document.createElement('span');label.className='crumb current';label.textContent='Недавние';host.appendChild(label);}
     }
+    function navigateTo(id,push=true){currentFolderId=id;recentMode=false;$('searchInput').value='';if(push){historyStack=historyStack.slice(0,historyIndex+1);historyStack.push(id);historyIndex=historyStack.length-1;}render();}
+    function updateExplorerNav(){const current=folderById(currentFolderId);$('addressPath').textContent=recentMode?'Главная › Недавние':('Главная'+(current.path?' › '+current.path.split('/').join(' › '):''));$('backBtn').disabled=historyIndex<=0;$('forwardBtn').disabled=historyIndex>=historyStack.length-1;$('upBtn').disabled=!current.parentId;$('listViewBtn').classList.toggle('active',viewMode==='list');$('gridViewBtn').classList.toggle('active',viewMode==='grid');}
     function render(){
       const query=$('searchInput').value.trim().toLocaleLowerCase('ru');
       const current=folderById(currentFolderId);
       $('currentTitle').textContent=recentMode?'Недавние':(query?'Результаты поиска':current.name);
       $('currentIcon').innerHTML=svg(recentMode?'file':'folder',20);
-      renderBreadcrumbs();renderTree();
+      renderBreadcrumbs();renderTree();updateExplorerNav();
       $('allCount').textContent=files.length;
       let visibleFolders=[],visibleFiles=[];
       if(query){visibleFiles=files.filter(f=>f.name.toLocaleLowerCase('ru').includes(query)||getFolderPath(f.folderId).toLocaleLowerCase('ru').includes(query));}
@@ -174,15 +216,15 @@
       if(!total){
         const empty=document.createElement('div');empty.className='empty';empty.innerHTML=`<div class="empty-inner"><div class="empty-art">${svg(query?'search':'folder',38)}</div><h3>${query?'Ничего не найдено':'Здесь пока пусто'}</h3><p>${query?'Попробуйте изменить поисковый запрос.':'Создайте папку для порядка или загрузите файлы с компьютера. Они появятся здесь.'}</p>${!query&&!recentMode?'<button class="btn btn-primary" id="emptyUploadBtn">'+svg('plus',15)+' Загрузить файлы</button>':''}<div class="drop-hint">Или перетащите файлы в это окно</div></div>`;listing.appendChild(empty);const emptyUpload=$('emptyUploadBtn');if(emptyUpload)emptyUpload.addEventListener('click',()=> $('fileInput').click());return;
       }
-      const table=document.createElement('div');table.className='table-wrap';
-      const header=document.createElement('div');header.className='table-header';header.innerHTML='<span>Название</span><span>Расположение</span><span>Изменено</span><span>Действия</span>';table.appendChild(header);
+      const table=document.createElement('div');table.className='table-wrap'+(viewMode==='grid'?' listing grid-view':'');
+      const header=document.createElement('div');header.className='table-header';header.innerHTML='<span>Имя</span><span>Дата изменения</span><span>Тип</span><span>Размер</span><span></span>';table.appendChild(header);
       visibleFolders.forEach(folder=>{
-        const row=document.createElement('div');row.className='item-row';const inner=document.createElement('div');inner.className='file-row';inner.innerHTML=`<div class="file-main"><div class="file-icon folder">${svg('folder',19)}</div><div style="min-width:0"><div class="file-name"></div><div class="file-sub">Папка · ${childrenOf(folder.id).length} вложенных папок</div></div></div><div class="file-location">${escapeHtml(getFolderPath(folder.parentId))}</div><div class="file-date">${formatDate(folder.createdAt)}</div><div class="file-actions"><button class="icon-btn" data-action="rename-folder" title="Переименовать">${svg('text',15)}</button><button class="icon-btn delete" data-action="delete-folder" title="Удалить папку">${svg('trash',15)}</button></div>`;
-        inner.querySelector('.file-name').textContent=folder.name;inner.querySelector('.file-main').style.cursor='pointer';inner.querySelector('.file-main').addEventListener('click',()=>{currentFolderId=folder.id;recentMode=false;$('searchInput').value='';render();});inner.querySelector('[data-action="rename-folder"]').addEventListener('click',()=>renameFolder(folder));inner.querySelector('[data-action="delete-folder"]').addEventListener('click',()=>deleteFolder(folder));row.appendChild(inner);table.appendChild(row);
+        const row=document.createElement('div');row.className='item-row';const inner=document.createElement('div');inner.className='file-row';inner.innerHTML=`<div class="file-main"><div class="file-icon folder">${svg('folder',19)}</div><div style="min-width:0"><div class="file-name"></div><div class="file-sub">Папка · ${childrenOf(folder.id).length} вложенных папок</div></div></div><div class="file-date">${formatDate(folder.createdAt)}</div><div class="file-location">Папка</div><div class="file-location">—</div><div class="file-actions"><button class="icon-btn" data-action="rename-folder" title="Переименовать">${svg('text',15)}</button><button class="icon-btn delete" data-action="delete-folder" title="Удалить папку">${svg('trash',15)}</button></div>`;
+        inner.querySelector('.file-name').textContent=folder.name;inner.querySelector('.file-main').style.cursor='pointer';inner.querySelector('.file-main').addEventListener('click',()=>{navigateTo(folder.id);});inner.querySelector('[data-action="rename-folder"]').addEventListener('click',()=>renameFolder(folder));inner.querySelector('[data-action="delete-folder"]').addEventListener('click',()=>deleteFolder(folder));row.appendChild(inner);table.appendChild(row);
       });
       visibleFiles.forEach(file=>{
-        const row=document.createElement('div');row.className='item-row';const inner=document.createElement('div');inner.className='file-row';const kind=fileIcon(file);inner.innerHTML=`<div class="file-main"><div class="file-icon ${kind}">${svg(kind,19)}</div><div style="min-width:0"><div class="file-name"></div><div class="file-sub">${escapeHtml(file.type||'Файл')} · ${formatSize(file.size)}</div></div></div><div class="file-location"></div><div class="file-date">${formatDate(file.updatedAt)}</div><div class="file-actions"><button class="icon-btn" data-action="preview" title="Открыть">${svg('eye',15)}</button><button class="icon-btn" data-action="download" title="Скачать">${svg('download',15)}</button><button class="icon-btn delete" data-action="delete" title="Удалить">${svg('trash',15)}</button></div>`;
-        inner.querySelector('.file-name').textContent=file.name;inner.querySelector('.file-location').textContent=getFolderPath(file.folderId);inner.querySelector('.file-main').style.cursor='pointer';inner.querySelector('.file-main').addEventListener('click',()=>openPreview(file));inner.querySelector('[data-action="preview"]').addEventListener('click',()=>openPreview(file));inner.querySelector('[data-action="download"]').addEventListener('click',()=>downloadFile(file));inner.querySelector('[data-action="delete"]').addEventListener('click',()=>deleteFile(file));row.appendChild(inner);table.appendChild(row);
+        const row=document.createElement('div');row.className='item-row';const inner=document.createElement('div');inner.className='file-row';const kind=fileIcon(file);inner.innerHTML=`<div class="file-main"><div class="file-icon ${kind}">${svg(kind,19)}</div><div style="min-width:0"><div class="file-name"></div><div class="file-sub">${escapeHtml(file.type||'Файл')} · ${formatSize(file.size)}</div></div></div><div class="file-date">${formatDate(file.updatedAt)}</div><div class="file-location">${escapeHtml((file.name.split('.').pop()||'Файл').toUpperCase())}</div><div class="file-location">${formatSize(file.size)}</div><div class="file-actions"><button class="icon-btn" data-action="preview" title="Открыть">${svg('eye',15)}</button><button class="icon-btn" data-action="download" title="Скачать">${svg('download',15)}</button><button class="icon-btn delete" data-action="delete" title="Удалить">${svg('trash',15)}</button></div>`;
+        inner.querySelector('.file-name').textContent=file.name;inner.querySelector('.file-main').style.cursor='pointer';inner.querySelector('.file-main').addEventListener('click',()=>openPreview(file));inner.querySelector('[data-action="preview"]').addEventListener('click',()=>openPreview(file));inner.querySelector('[data-action="download"]').addEventListener('click',()=>downloadFile(file));inner.querySelector('[data-action="delete"]').addEventListener('click',()=>deleteFile(file));row.appendChild(inner);table.appendChild(row);
       });
       listing.appendChild(table);
     }
@@ -212,8 +254,15 @@
     $('fileInput').addEventListener('change',e=>addFiles(e.target.files));
     $('searchInput').addEventListener('input',()=>{recentMode=false;render();});
     $('sortSelect').addEventListener('change',render);
-    $('allFilesBtn').addEventListener('click',()=>{currentFolderId=ROOT_ID;recentMode=false;$('searchInput').value='';$('allFilesBtn').classList.add('active');$('recentBtn').classList.remove('active');render();});
+    $('allFilesBtn').addEventListener('click',()=>{navigateTo(ROOT_ID);recentMode=false;$('searchInput').value='';$('allFilesBtn').classList.add('active');$('recentBtn').classList.remove('active');render();});
     $('recentBtn').addEventListener('click',()=>{recentMode=true;$('allFilesBtn').classList.remove('active');$('recentBtn').classList.add('active');$('searchInput').value='';render();});
+    $('backBtn').addEventListener('click',()=>{if(historyIndex>0){historyIndex--;currentFolderId=historyStack[historyIndex];recentMode=false;render();}});
+    $('forwardBtn').addEventListener('click',()=>{if(historyIndex<historyStack.length-1){historyIndex++;currentFolderId=historyStack[historyIndex];recentMode=false;render();}});
+    $('upBtn').addEventListener('click',()=>{const f=folderById(currentFolderId);if(f.parentId)navigateTo(f.parentId);});
+    $('refreshBtn').addEventListener('click',async()=>{try{await refreshData();render();showToast('Содержимое обновлено');}catch(e){showToast(e.message);}});
+    $('listViewBtn').addEventListener('click',()=>{viewMode='list';render();});$('gridViewBtn').addEventListener('click',()=>{viewMode='grid';render();});
+    $('homeNav').addEventListener('click',()=>navigateTo(ROOT_ID));$('recentNav').addEventListener('click',()=>{$('recentBtn').click();});
+    for(const [id,word] of [['desktopNav','Рабочий стол'],['downloadsNav','Загрузки'],['documentsNav','Документы'],['picturesNav','Изображения']])$(id).addEventListener('click',()=>{const f=folders.find(x=>x.name.toLocaleLowerCase('ru')===word.toLocaleLowerCase('ru'));if(f)navigateTo(f.id);else showToast('Создайте папку «'+word+'», чтобы использовать этот раздел.');});
     document.querySelectorAll('[data-close]').forEach(button=>button.addEventListener('click',()=>closeModal(button.dataset.close)));
     document.querySelectorAll('.modal-backdrop').forEach(backdrop=>backdrop.addEventListener('click',e=>{if(e.target===backdrop)closeModal(backdrop.id);}));
     document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeModal('folderModal');closeModal('previewModal');}if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='u'){e.preventDefault();$('fileInput').click();}});
